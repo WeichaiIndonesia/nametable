@@ -1,2 +1,0 @@
-# nametable
-Name Table
